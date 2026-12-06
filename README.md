@@ -8,7 +8,7 @@ Play Red Dead Redemption 2 story mode with friends — no port forwarding or pub
 
 Get the standalone Windows installer from **[Releases](https://github.com/EmKaChuu/RAWR-rdr2-Coop-installer/releases/latest)**:
 
-**[⬇ Download RAWR-Setup.exe](https://github.com/EmKaChuu/RAWR-rdr2-Coop-installer/releases/latest/download/RAWR-Setup.exe)** — RAWR 0.4.1 (Windows standalone installer, ~37 MB)
+**[⬇ Download RAWR-Setup.exe](https://github.com/EmKaChuu/RAWR-rdr2-Coop-installer/releases/latest/download/RAWR-Setup.exe)** — RAWR 0.5.0 (Windows standalone installer, ~37 MB)
 
 ## Installation & Usage
 
